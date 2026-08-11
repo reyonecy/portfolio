@@ -33,8 +33,8 @@ export default function PersonalChapter() {
             <Reveal delay={0.2}>
               <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
                 <Image
-                  src="https://images.pexels.com/photos/30319742/pexels-photo-30319742.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  alt="Traditional Nepalese buildings in Kathmandu's ancient streets"
+                  src="https://images.pexels.com/photos/11067500/pexels-photo-11067500.jpeg?auto=compress&cs=tinysrgb&w=800"
+                  alt="Serene and lush green hills of Nepal's picturesque landscape"
                   fill
                   className="object-cover"
                   sizes="(max-width: 768px) 100vw, 33vw"
@@ -43,7 +43,7 @@ export default function PersonalChapter() {
             </Reveal>
             <Reveal delay={0.3}>
               <p className="meta-text italic">
-                Kathmandu — where I learned to notice things.
+                Dang Ghorahi — where I learned to notice things.
               </p>
             </Reveal>
           </div>

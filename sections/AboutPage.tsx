@@ -118,14 +118,14 @@ export default function AboutPage() {
               <div>
                 <div className="relative aspect-[3/2] overflow-hidden rounded-sm">
                   <Image
-                    src="https://images.pexels.com/photos/15280106/pexels-photo-15280106.jpeg?auto=compress&cs=tinysrgb&w=800"
-                    alt="Annapurna peaks at dawn, Pokhara, Nepal"
+                    src="https://images.pexels.com/photos/15040423/pexels-photo-15040423.jpeg?auto=compress&cs=tinysrgb&w=800"
+                    alt="Aerial view of picturesque rural fields with terraced landscapes in Nepal"
                     fill
                     className="object-cover"
                     sizes="(max-width: 768px) 100vw, 50vw"
                   />
                 </div>
-                <p className="meta-text italic mt-3">Morning, somewhere in the hills.</p>
+                <p className="meta-text italic mt-3">The valley, somewhere quiet.</p>
               </div>
               <div className="md:pt-12">
                 <p className="body-prose italic text-pretty">

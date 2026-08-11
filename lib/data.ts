@@ -19,7 +19,7 @@ export const personalInfo = {
 export const personalStory = {
   heading: 'Beyond the code',
   paragraphs: [
-    "I grew up in Kathmandu, a city layered with old temples, narrow alleys, and the kind of noise that somehow settles into a rhythm. I think that shaped me more than I realize — I learned to find quiet in crowded places.",
+    "I was born in Dang Ghorahi, a valley in the midwestern hills of Nepal — wide fields, slow rivers, and the kind of quiet that only a small town can hold. I loved growing up there. The place taught me to pay attention to small things, and I carry that with me.",
     "I came to computer science sideways. I was curious about how systems work, how patterns repeat, how a small observation can explain something much bigger. Data felt like a language for that kind of curiosity.",
     "Outside of building things, I read slowly, walk often, and take photographs of places that feel like they are holding still. I care more about understanding than impressing, and I try to keep things honest.",
   ],
@@ -152,11 +152,11 @@ export const education: Education[] = [
 
 export const aboutPage = {
   whoIAm: [
-    "My name is Reyone Chaudhary. I am from Kathmandu, Nepal, and I am in my final years of studying computer science at Tribhuvan University.",
+    "My name is Reyone Chaudhary. I was born in Dang Ghorahi, a valley in midwestern Nepal, and I am in my final years of studying computer science at Tribhuvan University in Kathmandu.",
     "I came to this field because I wanted to understand how things work — not just use them. Data and machine learning gave me a way to ask questions and actually get answers back, and that feeling has not worn off.",
   ],
   background: [
-    "I grew up in a city that is very old and very alive. Kathmandu teaches you to notice things — the way light falls on a brick wall, the way a crowd moves around a temple, the way a problem can sit in front of you for a long time before it resolves.",
+    "I grew up in Dang Ghorahi, a valley town surrounded by green hills and wide fields. It is a calm place. Growing up there, I spent a lot of time outdoors — walking, watching the seasons change, and learning to notice the kind of small details that most people walk past.",
     "I think that is why I gravitated toward data. It is a way of noticing carefully, and of taking what you noticed and turning it into something you can show someone else.",
   ],
   whatIEnjoy: [
