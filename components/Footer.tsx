@@ -1,60 +1,73 @@
-import { Github, Linkedin, Instagram, Twitter } from 'lucide-react';
+import { Github, Linkedin, Instagram, Twitter, Mail } from 'lucide-react';
 import { personalInfo } from '@/lib/data';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-background-secondary dark:bg-background-dark-secondary border-t border-gray-100 dark:border-gray-800">
-      <div className="max-w-6xl mx-auto px-6 lg:px-12 py-12">
-        <div className="flex flex-col md:flex-row justify-between items-center space-y-6 md:space-y-0">
-          <div className="text-center md:text-left">
-            <p className="font-heading text-xl font-semibold text-accent mb-2">
-              {personalInfo.name}
-            </p>
-            <p className="text-text-secondary dark:text-text-dark-secondary text-sm">
-              Copyright {currentYear}. All rights reserved.
-            </p>
+    <footer className="border-t border-line bg-background-warm">
+      <div className="container-wide py-16">
+        <div className="flex flex-col md:flex-row justify-between gap-10">
+          <div>
+            <p className="font-serif text-xl text-ink">{personalInfo.name}</p>
+            <p className="meta-text mt-1">{personalInfo.location}</p>
+            <a
+              href={`mailto:${personalInfo.email}`}
+              className="meta-text mt-3 inline-block link-quiet"
+            >
+              {personalInfo.email}
+            </a>
           </div>
 
-          <div className="flex items-center space-x-4">
+          <div className="flex items-start gap-5">
+            <a
+              href={`mailto:${personalInfo.email}`}
+              className="text-ink-faint hover:text-accent transition-colors duration-300"
+              aria-label="Email"
+            >
+              <Mail size={18} />
+            </a>
             <a
               href={personalInfo.social.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-text-secondary dark:text-text-dark-secondary hover:text-accent transition-colors duration-200"
+              className="text-ink-faint hover:text-accent transition-colors duration-300"
               aria-label="GitHub"
             >
-              <Github size={20} />
+              <Github size={18} />
             </a>
             <a
               href={personalInfo.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-text-secondary dark:text-text-dark-secondary hover:text-accent transition-colors duration-200"
+              className="text-ink-faint hover:text-accent transition-colors duration-300"
               aria-label="LinkedIn"
             >
-              <Linkedin size={20} />
+              <Linkedin size={18} />
             </a>
             <a
               href={personalInfo.social.instagram}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-text-secondary dark:text-text-dark-secondary hover:text-accent transition-colors duration-200"
+              className="text-ink-faint hover:text-accent transition-colors duration-300"
               aria-label="Instagram"
             >
-              <Instagram size={20} />
+              <Instagram size={18} />
             </a>
             <a
               href={personalInfo.social.twitter}
               target="_blank"
               rel="noopener noreferrer"
-              className="p-2 text-text-secondary dark:text-text-dark-secondary hover:text-accent transition-colors duration-200"
+              className="text-ink-faint hover:text-accent transition-colors duration-300"
               aria-label="Twitter"
             >
-              <Twitter size={20} />
+              <Twitter size={18} />
             </a>
           </div>
+        </div>
+
+        <div className="mt-12 pt-6 border-t border-line">
+          <p className="meta-text">© {currentYear} {personalInfo.name}. All rights reserved.</p>
         </div>
       </div>
     </footer>

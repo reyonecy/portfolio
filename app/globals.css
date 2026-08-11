@@ -8,90 +8,71 @@
   }
 
   body {
-    @apply bg-background text-text-primary font-body antialiased;
+    @apply bg-background text-ink font-sans antialiased;
+    font-feature-settings: 'ss01', 'cv01';
   }
 
-  .dark body {
-    @apply bg-background-dark text-text-dark-primary;
-  }
-
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-heading;
+  ::selection {
+    @apply bg-accent-soft text-ink;
   }
 }
 
 @layer components {
-  .section-padding {
-    @apply px-6 py-16 md:px-12 lg:px-24 lg:py-24;
+  .container-narrow {
+    @apply max-w-prose mx-auto px-6 md:px-8;
   }
 
-  .section-container {
-    @apply max-w-6xl mx-auto;
+  .container-wide {
+    @apply max-w-wide mx-auto px-6 md:px-8;
   }
 
-  .card {
-    @apply bg-card-light rounded-lg shadow-sm border border-gray-100/50 p-6;
+  .section-spacing {
+    @apply py-20 md:py-32;
   }
 
-  .dark .card {
-    @apply bg-card-dark border border-gray-800;
+  .section-spacing-tight {
+    @apply py-16 md:py-24;
   }
 
-  .btn-primary {
-    @apply inline-flex items-center justify-center px-6 py-3 bg-accent text-white font-medium rounded-lg transition-all duration-200 hover:bg-accent-hover;
+  .eyebrow {
+    @apply text-xs uppercase tracking-[0.18em] text-ink-faint font-sans;
   }
 
-  .btn-secondary {
-    @apply inline-flex items-center justify-center px-6 py-3 bg-transparent text-text-primary font-medium rounded-lg border border-gray-300 transition-all duration-200 hover:bg-background-secondary;
+  .heading-display {
+    @apply font-serif font-light text-ink leading-[1.1] tracking-tight;
   }
 
-  .dark .btn-secondary {
-    @apply text-text-dark-primary border border-gray-700 hover:bg-background-dark-secondary;
+  .heading-section {
+    @apply font-serif font-normal text-ink leading-[1.15] tracking-tight;
   }
 
-  .heading-xl {
-    @apply text-4xl md:text-5xl lg:text-6xl font-heading font-semibold text-text-primary;
+  .body-prose {
+    @apply text-ink-soft leading-[1.75] text-[1.0625rem];
   }
 
-  .dark .heading-xl {
-    @apply text-text-dark-primary;
+  .meta-text {
+    @apply text-sm text-ink-faint font-sans;
   }
 
-  .heading-lg {
-    @apply text-3xl md:text-4xl font-heading font-semibold text-text-primary;
+  .divider {
+    @apply border-t border-line;
   }
 
-  .dark .heading-lg {
-    @apply text-text-dark-primary;
+  .link-quiet {
+    @apply text-ink-soft underline decoration-line decoration-1 underline-offset-[3px] hover:text-ink hover:decoration-accent transition-colors duration-300;
   }
 
-  .heading-md {
-    @apply text-2xl md:text-3xl font-heading font-medium text-text-primary;
-  }
-
-  .dark .heading-md {
-    @apply text-text-dark-primary;
-  }
-
-  .text-body {
-    @apply text-base md:text-lg text-text-secondary leading-relaxed;
-  }
-
-  .dark .text-body {
-    @apply text-text-dark-secondary;
-  }
-
-  .section-alt {
-    @apply bg-background-secondary;
-  }
-
-  .dark .section-alt {
-    @apply bg-background-dark-secondary;
+  .link-accent {
+    @apply text-ink underline decoration-accent decoration-1 underline-offset-[3px] hover:text-accent-hover transition-colors duration-300;
   }
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
+  }
+
+  .text-pretty {
+    text-wrap: pretty;
   }
 }

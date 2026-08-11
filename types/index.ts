@@ -2,47 +2,32 @@ export interface Project {
   id: string;
   title: string;
   description: string;
+  longDescription?: string;
+  why: string;
+  learned?: string;
   image: string;
-  category: ProjectCategory;
+  category: string;
   technologies: string[];
   github?: string;
   demo?: string;
   featured?: boolean;
+  size?: 'large' | 'small';
 }
 
-export type ProjectCategory =
-  | 'Data Analytics'
-  | 'Machine Learning'
-  | 'Computer Vision'
-  | 'AI Applications'
-  | 'IoT + AI';
-
-export interface Skill {
-  name: string;
-  category: SkillCategory;
-  icon?: string;
-}
-
-export type SkillCategory = 'Data' | 'AI & ML' | 'Tools';
-
-export interface Certification {
-  id: string;
-  name: string;
-  issuer: string;
-  date: string;
-  verificationLink?: string;
-  category?: string;
+export interface SkillGroup {
+  label: string;
+  items: string[];
 }
 
 export interface Experience {
   id: string;
-  title: string;
+  role: string;
   organization: string;
-  type: 'education' | 'work' | 'certification' | 'project';
-  startDate: string;
-  endDate?: string;
-  description?: string;
-  location?: string;
+  period: string;
+  description: string;
+  workedOn: string;
+  learned?: string;
+  technologies?: string[];
 }
 
 export interface Education {
@@ -52,13 +37,13 @@ export interface Education {
   coursework?: string[];
 }
 
-export interface BlogPost {
-  id: string;
+export interface PersonalInterest {
   title: string;
-  excerpt: string;
-  date: string;
-  readingTime: string;
-  category: string;
-  link: string;
-  platform: 'medium' | 'linkedin' | 'personal';
+  description: string;
+}
+
+export interface PhotoMoment {
+  url: string;
+  alt: string;
+  caption?: string;
 }
