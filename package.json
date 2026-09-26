@@ -2,6 +2,22 @@
   "name": "portfolio",
   "version": "0.1.0",
   "private": true,
+  "description": "A clean, minimalistic, and professional portfolio website showcasing my work in Data Science, AI, and Software Development.",
+  "homepage": "https://github.com/reyonecy/portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/reyonecy/portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/reyonecy/portfolio.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "tailwind.config.js",
+  "directories": {
+    "lib": "lib"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
