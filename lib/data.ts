@@ -7,7 +7,8 @@ export const personalInfo = {
   email: 'reyonechaudhary@gmail.com',
   phone: '+977 9849183153',
   location: 'Kathmandu, Nepal',
-  intro: "I'm a student of computer science who spends most of my time thinking about data — how to understand it, how to learn from it, and how to turn it into something useful.",
+  intro: "I'm a student of computer science who focuses on technology as a whole, looking at how software, data, or AI can solve complex problems and create real value. From my view, the question of 'why' must always come before 'how' when building anything.",
+
   social: {
     github: 'https://github.com/reyonecy',
     linkedin: 'https://www.linkedin.com/in/reyone-chaudhary-359038271/',
@@ -19,16 +20,18 @@ export const personalInfo = {
 export const personalStory = {
   heading: 'Beyond the code',
   paragraphs: [
-    "I was born in Dang Ghorahi, a valley in the midwestern hills of Nepal — wide fields, slow rivers, and the kind of quiet that only a small town can hold. I loved growing up there. The place taught me to pay attention to small things, and I carry that with me.",
-    "I came to computer science sideways. I was curious about how systems work, how patterns repeat, how a small observation can explain something much bigger. Data felt like a language for that kind of curiosity.",
-    "Outside of building things, I read slowly, walk often, and take photographs of places that feel like they are holding still. I care more about understanding than impressing, and I try to keep things honest.",
+    "I was born in Dang Ghorahi, a valley in the midwestern hills of Nepal known as the largest valley in Nepal and often cited as the second-largest in Asia. Growing up amidst its slow-moving rivers, wide fields, and the distinct quiet of a small town taught me to notice the small things a habit of close attention that still shapes how I see the world.",
+    "I came to computer science sideways. I became captivated by technologies, their internal workings, and how their sheer abstractness makes people's lives easier without them ever realizing it. For me, understanding how these invisible layers function is a natural extension of my curiosity about patterns and systems.",
+    "Outside of building things, I read for pure curiosity delving into anything that surprises or interests me, from the complexities of life, the good and the bad, to the story of how humanity got to where it is today. I also play the guitar and piano, singing and playing the songs I love brings me a deep sense of peace and joy. I value understanding over impressing, and in both my life and my work, I simply try to keep things honest."
   ],
   interests: [
-    { title: 'Reading', description: 'Essays, philosophy, and the occasional novel — anything that slows me down.' },
-    { title: 'Photography', description: 'Old streets, morning light, and the quiet moments people walk past.' },
-    { title: 'Walking', description: 'The best way I have found to think through a problem.' },
-    { title: 'Teaching', description: 'Helping friends with concepts I once struggled with myself.' },
+    { title: 'Reading', description: 'Driven by pure curiosity delving into anything that surprises or interests me, from the complexities of life, the good and the bad, to philosophy and how humanity got to where it is today.' },
+     { title: 'Photography', description: 'Capturing things that reveal beautiful stories or intricate patterns when closely observed, focusing on the detailed textures of nature, animals, plants, and quiet subjects.' },
+    { title: 'Music', description: 'Playing the guitar and piano; singing and playing the songs I love brings me a deep sense of peace and joy.' },
+    { title: 'Fitness', description: 'Working out for myself it keeps me healthy, highly energetic, and confident.' },
+    { title: 'Teaching', description: 'Truly enjoy helping others by understanding their perspective on a topic, finding relatable ways to connect with them, and breaking concepts down in a language they can genuinely understand.' },
   ] as PersonalInterest[],
+
 };
 
 export const transition = {

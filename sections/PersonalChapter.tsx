@@ -18,36 +18,36 @@ export default function PersonalChapter() {
           </h2>
         </Reveal>
 
-        <div className="grid md:grid-cols-12 gap-10 md:gap-16 items-start">
-          <div className="md:col-span-7 md:col-start-1">
-            <RevealStagger className="space-y-7">
-              {personalStory.paragraphs.map((para, i) => (
-                <RevealItem key={i}>
-                  <p className="body-prose text-pretty">{para}</p>
-                </RevealItem>
-              ))}
-            </RevealStagger>
-          </div>
+          <div className="space-y-16">
+            <div>
+              <RevealStagger className="space-y-7">
+                {personalStory.paragraphs.map((para, i) => (
+                  <RevealItem key={i}>
+                    <p className="body-prose text-pretty">{para}</p>
+                  </RevealItem>
+                ))}
+              </RevealStagger>
+            </div>
 
-          <div className="md:col-span-4 md:col-start-9 space-y-6 md:sticky md:top-28">
-            <Reveal delay={0.2}>
-              <div className="relative aspect-[4/5] overflow-hidden rounded-sm">
-                <Image
-                  src="https://images.pexels.com/photos/11067500/pexels-photo-11067500.jpeg?auto=compress&cs=tinysrgb&w=800"
-                  alt="Serene and lush green hills of Nepal's picturesque landscape"
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                />
-              </div>
-            </Reveal>
-            <Reveal delay={0.3}>
-              <p className="meta-text italic">
-                Dang Ghorahi — where I learned to notice things.
-              </p>
-            </Reveal>
+            <div className="space-y-4">
+              <Reveal delay={0.2}>
+                <div className="relative aspect-[16/9] overflow-hidden rounded-sm">
+                  <Image
+                    src="/my_place.jpg"
+                    alt="View of my place"
+                    fill
+                    className="object-cover mask-image-[radial-gradient(circle,black_50%,transparent_100%)]"
+                    sizes="100vw"
+                  />
+                </div>
+              </Reveal>
+              <Reveal delay={0.3}>
+                <p className="meta-text italic flex text-center">
+                  The place where I grew up, I would lose myself for hours gazing at the horizon where the massive green fields and hills met the endless sky.
+                </p>
+              </Reveal>
+            </div>
           </div>
-        </div>
 
         <div className="mt-24">
           <Reveal>
