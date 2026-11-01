@@ -87,7 +87,7 @@ export const projects: Project[] = [
     id: '2',
     title: 'Chariblock',
     description: 'A decentralized charity platform combining blockchain transparency with a Django backend.',
-    why: 'Charitable giving mostly runs on trust alone — I wanted to see what it looks like when a donation can actually be verified instead of just promised.',
+    why: 'Charitable giving mostly runs on trust alone. I wanted to see what it looks like when a donation can actually be verified instead of just promised.',
     learned: 'Blockchain and a conventional backend solve different problems and need to be treated that way. The chain handles trust; Django handles everything that needs to be fast and flexible.',
     image: '/projectspics/chariblock.png',
     category: 'Full-Stack Development',
