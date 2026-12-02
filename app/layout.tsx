@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { Inter, Fraunces } from 'next/font/google';
 import './globals.css';
+import { siteConfig } from '@/lib/site';
 import { Analytics } from '@vercel/analytics/next';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
@@ -19,7 +20,12 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: 'Reyone Chaudhary | Data & AI Developer',
+  metadataBase: new URL(siteConfig.url),
+  title: {
+    default: 'Reyone Chaudhary | Data & AI Developer',
+    template: '%s | Reyone Chaudhary',
+  },
+  alternates: { types: { 'application/rss+xml': '/feed.xml' } },
   description: 'Data Enthusiast, AI Developer, and ML Engineer specializing in machine learning, data analytics, and building intelligent systems.',
   keywords: ['Data Science', 'Machine Learning', 'AI', 'Deep Learning', 'Python', 'TensorFlow', 'Computer Vision'],
   authors: [{ name: 'Reyone Chaudhary' }],

@@ -120,9 +120,9 @@ export const skillGroups: SkillGroup[] = [
 export const currentlyExploring = {
   heading: 'Currently exploring',
   items: [
-    'Going deeper into how transformer models actually work — not just using them, but reading the papers and re-implementing parts from scratch.',
-    'Applied computer vision for real-world, messy environments — not benchmarks, but actual cameras and actual light.',
-    'Writing more about what I learn. I have found that explaining things clearly is the fastest way to find out what I do not understand.',
+    'How to build systems that refuse to fall over: scalable, fault-tolerant architecture, and the art of designing for the day something inevitably breaks.',
+    'Edge AI: what happens when intelligence moves out of the data center and onto the device in your hand, and where its limits (power, memory, latency) force clever trade-offs.',
+    'AI safety, governance and risk: trying to understand the world AI is about to create, what could go wrong, what could go remarkably right, and who gets to decide.',
   ],
 };
 
